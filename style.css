@@ -1,0 +1,107 @@
+/* General Style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Main Heading */
+h1 {
+    color: #243b55;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Card Design */
+.card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* Sub Headings */
+h3 {
+    color: #243b55;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    font-size: 15px;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #315caa;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #24477f;
+}
+
+.btn-success {
+    background-color: #26966f;
+    border: none;
+}
+
+.btn-success:hover {
+    background-color: #197653;
+}
+
+/* Error Message */
+#errorMessage {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Students List */
+#studentsList {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Final Report */
+#finalReport {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 20px !important;
+    }
+}
